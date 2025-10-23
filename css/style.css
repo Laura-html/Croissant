@@ -1,8 +1,12 @@
 body {
-  background-color: aliceblue;
+  background-color: rgb(180, 172, 225);
 }
 
 h1 {
+  text-align: center;
+}
+
+p {
   text-align: center;
 }
 
