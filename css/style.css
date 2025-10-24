@@ -11,6 +11,10 @@ p {
 }
 
 a {
-  display: block;
   color: blue;
+  margin: 5px;
+}
+footer {
+  text-align: center;
+  display: block;
 }
